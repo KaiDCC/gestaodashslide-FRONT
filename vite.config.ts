@@ -7,11 +7,11 @@ export default defineConfig({
   plugins: [react(), tsconfigPaths()],
   server: {
     // Opcional: ajuste se quiser expor em rede
-    host: '10.0.0.59',
+    host: '10.0.0.85',
     port: 5175, // porta front
     proxy: {
       '/api': {
-        target: 'http://10.0.0.59:8005',
+        target: 'http://10.0.0.85:8005',
         changeOrigin: true,
         secure: false,
         // remove o prefixo /api antes de enviar pro backend
